@@ -1,0 +1,71 @@
+MASTER CMD WORKFLOW — SPRINT S1
+Repository: aigovbrasil/aigovbrasil
+Version: 1.0
+Date: 2026-05-14
+
+---
+
+SPRINT S1 OBJECTIVES
+
+1. Publish aigovbrasil repository v1.0 to GitHub
+2. Validate all 24 skills are production-ready
+3. Complete documentation suite
+4. Establish Review Journal workflow system
+
+---
+
+WORKFLOW COMMANDS
+
+PACKAGING (cmd-01-pps)
+  T03 — Create skill ZIP packages
+  T07 — Generate skill manifests
+  T12 — Push to GitHub with commit message
+
+SKILL IMPROVEMENT (cmd-02-mirp)
+  W01 [skill-name] — Run improvement pipeline on skill
+  W02 [skill-name] — Register improved skill
+  W03 — Batch improve all skills in category
+
+RESEARCH (cmd-03-maro)
+  MAO [topic] — Multi-agent research on topic
+  MAO-BRIEF [topic] — Quick research brief
+  MAO-DEEP [topic] — Deep research with citations
+
+---
+
+SPRINT S1 TASK LIST
+
+Phase 1: Repository Setup
+  [x] Clone repository
+  [x] Build directory structure
+  [x] Copy all skill files
+  [x] Create documentation
+  [ ] Push to GitHub (IN PROGRESS)
+
+Phase 2: Validation
+  [ ] Test praxis-os in claude.ai
+  [ ] Test x-ray-orchestrator
+  [ ] Verify all skill ZIPs install correctly
+  [ ] Review all SKILL.md files
+
+Phase 3: Publication
+  [ ] Update GitHub repository description
+  [ ] Add topics/tags
+  [ ] Create v1.0 release
+  [ ] Enable GitHub Pages (optional)
+
+---
+
+COMMIT MESSAGE TEMPLATE
+
+"feat: [description]
+
+- [change 1]
+- [change 2]
+- [change 3]
+
+Sprint: S1 | Build: v1.0"
+
+---
+
+END OF SPRINT S1 WORKFLOW

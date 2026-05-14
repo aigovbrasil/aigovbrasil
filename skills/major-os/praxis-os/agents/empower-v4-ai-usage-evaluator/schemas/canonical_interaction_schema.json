@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Empower V4 Canonical Interaction",
+  "type": "object",
+  "required": [
+    "interaction_id",
+    "account_id",
+    "conversation_id",
+    "user_prompt",
+    "assistant_response"
+  ],
+  "properties": {
+    "interaction_id": {"type": "string"},
+    "account_id": {"type": "string"},
+    "conversation_id": {"type": "string"},
+    "timestamp": {"type": ["string", "null"]},
+    "user_prompt": {"type": "string"},
+    "assistant_response": {"type": "string"},
+    "task_type": {"type": ["string", "null"]},
+    "prompt_format": {"type": ["string", "null"]},
+    "context_richness": {"type": ["string", "null"]},
+    "prompt_length": {"type": ["number", "null"]},
+    "response_length": {"type": ["number", "null"]},
+    "turn_sequence": {"type": ["number", "null"]},
+    "source_file": {"type": ["string", "null"]},
+    "quality_label_status": {"type": ["string", "null"]}
+  }
+}

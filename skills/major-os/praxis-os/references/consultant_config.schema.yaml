@@ -1,0 +1,45 @@
+# PRAXIS.OS — Consultant Config Schema
+# Single source of truth for consultant identity, brand, mode, and method weights.
+# All 23 agents read from this file. Never invent fields not listed here.
+
+consultant:
+  id: string                    # required, slug — ex: marina-costa
+  name: string                  # required, full name
+  email: string                 # optional
+  primary_method: enum          # required — one of: xray, bussola, mixed
+  operating_mode: enum          # required — one of: guided, hands_off
+  language: enum                # default pt-BR — one of: pt-BR, en, es
+
+brand:
+  primary_color: hex            # ex: "#0F6E56" — used by FORGE + delivery agents
+  accent_color: hex             # ex: "#EF9F27"
+  logo_url: string              # optional, https URL
+  font_family: string           # default "Anthropic Sans"
+  white_label: bool             # default true — strips PRAXIS branding from client deliverables
+
+method_weights:
+  # Bússola gate weights — analytical pipeline phase prioritization
+  diagnostic_depth: 0.0-1.0     # default 0.7
+  delivery_polish: 0.0-1.0      # default 0.8
+  simulation_priority: 0.0-1.0  # default 0.4 — bumps simulation-lab in routing
+
+  # X-Ray gate weights
+  epistemic_strictness: 0.0-1.0 # default 0.9 — never below 0.7
+  client_form_length: short|standard|deep  # default standard (25Q)
+
+mcp_integrations:
+  google_drive: bool            # default false
+  gmail: bool                   # default false
+  slack: bool                   # default false
+  linear: bool                  # default false
+  notion: bool                  # default false
+
+source_usage:
+  web_search_allowed: bool      # default true
+  uploaded_files_priority: high|medium|low  # default high
+  past_chats_search: bool       # default true
+
+deliverable_defaults:
+  ebook_format: html_standalone | pdf
+  dashboard_mode: consultor | cliente | both
+  package_extension: skill | zip

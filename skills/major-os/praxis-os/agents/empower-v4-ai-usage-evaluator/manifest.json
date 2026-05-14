@@ -1,0 +1,18 @@
+{
+  "name": "empower-v4-ai-usage-evaluator",
+  "version": "4.1.0-skill-md-normalized",
+  "created_for": "Empower V4 AI usage evaluation",
+  "entrypoint": "SKILL.md",
+  "main_script": "scripts/empower_v4_evaluator.py",
+  "included_scripts": [
+    "scripts/empower_v4_evaluator.py",
+    "scripts/build_epistemic.py",
+    "scripts/build_narrative_discovery.py"
+  ],
+  "included_examples": [
+    "examples/data/epistemic_data_extraction.xlsx",
+    "examples/data/epistemic_data_extraction_8.xlsx",
+    "examples/data/xray_discovery_research.xlsx"
+  ],
+  "status": "Active"
+}
